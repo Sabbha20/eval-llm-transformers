@@ -2,3 +2,7 @@ nltk
 gensim
 ipykernel
 scikit-learn
+pandas
+torch
+transformers
+datasets
