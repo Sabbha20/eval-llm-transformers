@@ -5,12 +5,18 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
+    "accelerate>=1.12.0",
+    "bertviz>=1.4.1",
     "datasets>=4.4.2",
     "gensim>=4.4.0",
     "ipykernel>=7.1.0",
     "nltk>=3.9.2",
     "pandas>=2.3.3",
+    "py7zr>=1.1.0",
     "scikit-learn>=1.8.0",
+    "sentencepiece>=0.2.1",
     "torch>=2.9.1",
     "transformers>=4.57.3",
+    "umap-learn>=0.5.11",
+    "urllib3>=2.6.2",
 ]

@@ -6,3 +6,9 @@ pandas
 torch
 transformers
 datasets
+accelerate
+bertviz
+umap-learn
+sentencepiece
+urllib3
+py7zr
